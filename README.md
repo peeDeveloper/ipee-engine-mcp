@@ -63,4 +63,8 @@ No modo pela internet não há login: cada projeto só é acessado pelo id secre
 
 Para continuar no aplicativo, exporte em ZIP e abra em **Meus Projetos › Importar**.
 
-`servidor.mjs` é gerado a partir do código do iPee Engine 2. Autores dos recursos: [CREDITOS.md](CREDITOS.md).
+`servidor.mjs` é gerado a partir do código do iPee Engine 2.
+
+## Licença
+
+Código sob a [licença MIT](LICENSE). Modelos, sons e texturas são CC0; as bibliotecas de terceiros mantêm as próprias licenças. Autores em [CREDITOS.md](CREDITOS.md).

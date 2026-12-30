@@ -20,5 +20,6 @@ O autor de cada recurso está em `public/library/index.json` e aparece nos detal
 | Preact | MIT |
 | CodeMirror | MIT |
 | fflate | MIT |
+| MCP TypeScript SDK, Zod (servidor MCP) | MIT |
 | Material Design Icons | Apache-2.0 |
 | Noto Sans | OFL-1.1 |
