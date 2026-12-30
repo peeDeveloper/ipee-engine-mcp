@@ -38,7 +38,7 @@ Os projetos ficam em `iPee-Engine`, na sua pasta de usuário. Para mudar, defina
 **Gemini CLI**
 
 ```sh
-gemini mcp add ipee-engine npx -y github:peeDeveloper/ipee-engine-mcp
+gemini mcp add --transport http ipee-engine https://ipee-engine-mcp.onrender.com/mcp
 ```
 
 ## Usar em qualquer IA, pelo site ou celular
@@ -54,8 +54,8 @@ Não há login: quando perguntarem a autenticação, escolha **nenhuma** e deixe
 | IA | Onde adicionar |
 | --- | --- |
 | Claude | Configurações › Conectores › Adicionar conector personalizado |
-| ChatGPT | No site: Configurações › Apps/Plugins, criar com o endereço do servidor MCP (em algumas contas é preciso ligar o Modo de desenvolvedor) |
-| Gemini | No site: Configurações › Apps conectados › adicionar app personalizado |
+| ChatGPT | No site: Plugins › adicionar servidor MCP próprio, autenticação "No authentication". A OpenAI garante o recurso nos planos Business, Enterprise e Edu; nos individuais, depende da conta |
+| Gemini | No site: Configurações › Apps conectados › Adicionar app personalizado; depois funciona também no celular. O Google exige 18 anos ou mais, histórico ligado e, por enquanto, estar nos EUA |
 | Grok | [grok.com/connectors](https://grok.com/connectors) › New Connector › Custom |
 | Mistral (Le Chat) | Connectors › Add › Custom MCP Connector |
 | Perplexity | Configurações › Connectors › Custom connector › Remote |
