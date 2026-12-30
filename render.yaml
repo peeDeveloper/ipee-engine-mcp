@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ipee-engine-mcp
+    runtime: node
+    plan: free
+    buildCommand: node --version
+    startCommand: node servidor.mjs --http
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "22"

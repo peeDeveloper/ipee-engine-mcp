@@ -1,1 +1,66 @@
-# ipee-engine-mcp
+# iPee Engine 2 — servidor MCP
+
+Crie jogos 2D e 3D conversando com um assistente compatível com [MCP](https://modelcontextprotocol.io) (Claude, Cursor, VS Code e outros). O assistente monta a cena, escreve os scripts e exporta o jogo. O projeto abre no aplicativo iPee Engine 2.
+
+> "Crie um RPG chamado Reino Perdido, coloque um dragão perto da vila e uma missão de juntar 10 moedas, e exporte o APK."
+
+## Instalar no computador
+
+Requer [Node.js 20+](https://nodejs.org) e [Git](https://git-scm.com). Não precisa de chave nem de conta.
+
+**Claude Desktop, Cursor e similares** — no arquivo de configuração MCP:
+
+```json
+{
+  "mcpServers": {
+    "ipee-engine": {
+      "command": "npx",
+      "args": ["-y", "github:peeDeveloper/ipee-engine-mcp"]
+    }
+  }
+}
+```
+
+**Claude Code**
+
+```sh
+claude mcp add ipee-engine -- npx -y github:peeDeveloper/ipee-engine-mcp
+```
+
+**VS Code**
+
+```sh
+code --add-mcp '{"name":"ipee-engine","command":"npx","args":["-y","github:peeDeveloper/ipee-engine-mcp"]}'
+```
+
+Os projetos ficam em `iPee-Engine`, na sua pasta de usuário. Para mudar, defina `IPEE_DIR`.
+
+## Usar pelo celular ou pelo site do Claude
+
+Celular e navegador não rodam programas locais, então o servidor precisa estar na internet:
+
+1. [Publique no Render](https://render.com/deploy?repo=https://github.com/peeDeveloper/ipee-engine-mcp) (há plano gratuito) ou em qualquer hospedagem com Node.js, usando `npm start`.
+2. No Claude, abra **Configurações › Conectores › Adicionar conector personalizado** e informe `https://SEU-ENDERECO/mcp`.
+
+No modo pela internet não há login: cada projeto só é acessado pelo id secreto dele. Projetos parados por 24 horas, ou os mais antigos quando há mais de 150, são apagados; exporte o ZIP para guardar. Variáveis: `PORT`, `PUBLIC_URL` (endereço público, se não for detectado) e `IPEE_DIR`.
+
+## Ferramentas
+
+| Ferramenta | O que faz |
+| --- | --- |
+| `consultar` | Modelos de jogo, objetos prontos, componentes e API de scripts |
+| `buscar_recursos` | Procura na biblioteca do engine e nos mais de 900 modelos CC0 da Loja |
+| `criar_projeto` | Cria um jogo a partir de um dos 10 modelos |
+| `listar_projetos`, `importar_projeto` | Projetos do computador (só no modo local) |
+| `ver_projeto`, `ver_cena`, `ler_arquivo` | Consulta o que já existe |
+| `adicionar_objetos`, `alterar_objetos`, `remover_objetos` | Monta a cena |
+| `editar_cena` | Céu, neblina, gravidade, cenas novas e cena inicial |
+| `escrever_script` | Lógica do jogo em JavaScript, com API em português |
+| `adicionar_recursos` | Copia sons, texturas, modelos e mapas para o projeto |
+| `configurar_projeto` | Nome, objetivo, itens, conquistas, multiplayer e dados do APK |
+| `verificar_projeto` | Procura recursos ausentes, scripts inválidos e referências quebradas |
+| `exportar` | ZIP do projeto, site do jogo ou APK assinado |
+
+Para continuar no aplicativo, exporte em ZIP e abra em **Meus Projetos › Importar**.
+
+`servidor.mjs` é gerado a partir do código do iPee Engine 2. Autores dos recursos: [CREDITOS.md](CREDITOS.md).
