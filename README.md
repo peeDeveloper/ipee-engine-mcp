@@ -40,7 +40,7 @@ Os projetos ficam em `iPee-Engine`, na sua pasta de usuário. Para mudar, defina
 Celular e navegador não rodam programas locais, então o servidor precisa estar na internet:
 
 1. [Publique no Render](https://render.com/deploy?repo=https://github.com/peeDeveloper/ipee-engine-mcp) (há plano gratuito) ou em qualquer hospedagem com Node.js, usando `npm start`.
-2. No Claude, abra **Configurações › Conectores › Adicionar conector personalizado** e informe `https://SEU-ENDERECO/mcp`.
+2. No Claude, abra **Configurações › Conectores › Adicionar conector personalizado** e informe `https://SEU-ENDERECO/mcp`. Deixe os campos de OAuth vazios: não há login.
 
 No modo pela internet não há login: cada projeto só é acessado pelo id secreto dele. Projetos parados por 24 horas, ou os mais antigos quando há mais de 150, são apagados; exporte o ZIP para guardar. Variáveis: `PORT`, `PUBLIC_URL` (endereço público, se não for detectado) e `IPEE_DIR`.
 
