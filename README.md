@@ -3,10 +3,14 @@
 Crie jogos 2D e 3D conversando com um assistente compatível com [MCP](https://modelcontextprotocol.io) (Claude, ChatGPT, Gemini, Grok, Cursor, VS Code e outros). O assistente monta a cena, escreve os scripts e exporta o jogo. O projeto abre no aplicativo iPee Engine 2.
 
 > "Crie um RPG chamado Reino Perdido, coloque um dragão perto da vila e uma missão de juntar 10 moedas, e exporte o APK."
+>
+> "Modele um robô com braços que mexem, faça a animação de acenar e coloque ele na entrada."
+>
+> "Deixe o jogo online para 4 pessoas, teste a conexão e exporte para Windows."
 
 ## Instalar no computador
 
-Requer [Node.js 20+](https://nodejs.org) e [Git](https://git-scm.com). Não precisa de chave nem de conta.
+Requer [Node.js 22+](https://nodejs.org) e [Git](https://git-scm.com). Não precisa de chave nem de conta. O primeiro uso baixa cerca de 300 MB, porque a biblioteca de modelos vem junto.
 
 **Claude Desktop, Cursor e similares** — no arquivo de configuração MCP:
 
@@ -43,7 +47,7 @@ gemini mcp add --transport http ipee-engine https://ipee-engine-mcp.onrender.com
 
 ## Usar em qualquer IA, com os seus projetos
 
-1. No aplicativo iPee Engine 2 (2.2 ou mais novo): **Configurações › Conexão externa (MCP)**, ligue **Permitir acesso externo** e toque em **Copiar**.
+1. No aplicativo iPee Engine 2 (3.0 ou mais novo; na 2.2 funciona sem os testes dentro do aplicativo): **Configurações › Conexão externa (MCP)**, ligue **Permitir acesso externo** e toque em **Copiar**.
 2. Na sua IA, adicione um conector com esse endereço. Ele tem esta forma: `https://ipee-engine-mcp.onrender.com/c/SUA-CHAVE/mcp`
 3. Peça pelo nome: "abra o projeto M e coloque três inimigos". Sem nome, vale o projeto aberto no aplicativo.
 
@@ -84,7 +88,7 @@ No plano gratuito do Render, o servidor dorme após cerca de 15 minutos sem uso,
 | --- | --- |
 | `consultar` | Guia de uso, modelos de jogo, objetos prontos, componentes e API de scripts |
 | `buscar_recursos` | Procura na biblioteca do engine e nos mais de 900 modelos CC0 da Loja |
-| `criar_projeto` | Cria um jogo a partir de um dos 10 modelos |
+| `criar_projeto` | Cria um jogo a partir de um dos 13 modelos |
 | `listar_projetos`, `gerenciar_projeto` | Lista, duplica e exclui projetos |
 | `importar_projeto` | Abre um ZIP (só no modo local) |
 | `ver_projeto`, `ver_cena`, `ler_arquivo` | Consulta o que já existe |
@@ -96,10 +100,16 @@ No plano gratuito do Render, o servidor dorme após cerca de 15 minutos sem uso,
 | `escrever_script` | Lógica do jogo em JavaScript, com API em português |
 | `adicionar_recursos` | Copia sons, texturas, modelos e mapas para o projeto |
 | `enviar_arquivo`, `gerenciar_arquivo` | Traz imagens, sons e modelos `.glb` de fora; renomeia, duplica, exclui e limpa |
-| `configurar_projeto` | Nome, objetivo, itens, conquistas, multiplayer e dados do APK |
-| `verificar_projeto` | Procura recursos ausentes, scripts inválidos e referências quebradas |
-| `exportar` | ZIP do projeto, site do jogo ou APK assinado |
-| `controlar_app` | No aplicativo aberto: abre projeto e cena, roda o jogo, lê o console, captura a tela, desfaz |
+| `modelar` | Cria e edita modelos 3D: formas, extrusão, chanfro, espelho, furos, materiais, esqueleto |
+| `ver_modelo` | Mostra o modelo em três ângulos, com medidas e triângulos |
+| `criar_pessoa` | Pessoa realista com rosto, corpo, cabelo, roupas e esqueleto |
+| `animar` | Cria animações por poses, usa prontas, muda velocidade e repetição |
+| `criar_interface` | Menus, HUDs, botões e painéis que já funcionam |
+| `multiplayer` | Liga o modo online, prepara a cena, testa o servidor e roda a prova com 2 jogadores no aplicativo |
+| `configurar_projeto` | Nome, objetivo, itens, conquistas, multiplayer, teclas e dados do APK e do computador |
+| `verificar_projeto` | Procura recursos ausentes, scripts inválidos e referências quebradas, e corrige o que for seguro |
+| `exportar` | ZIP do projeto, site, APK assinado, AAB, Windows (EXE) ou Linux |
+| `controlar_app` | No aplicativo aberto: abre projeto e cena, roda o jogo, mede o desempenho, lê o console, captura a tela, desfaz |
 | `configurar_app`, `backups` | Configurações do aplicativo e backups do aparelho |
 
 `controlar_app`, `configurar_app` e `backups` só existem no endereço com chave e agem no aplicativo aberto na tela. Sem a conexão, exporte em ZIP e abra em **Meus Projetos › Importar**.
@@ -108,4 +118,4 @@ No plano gratuito do Render, o servidor dorme após cerca de 15 minutos sem uso,
 
 ## Licença
 
-Código sob a [licença MIT](LICENSE). Modelos, sons e texturas são CC0; as bibliotecas de terceiros mantêm as próprias licenças. Autores em [CREDITOS.md](CREDITOS.md).
+Código sob a [licença MIT](LICENSE). Sons, texturas e parte dos modelos são CC0; outros modelos são CC BY e pedem crédito ao autor, que os jogos exportados mostram em Pausa › Créditos; as bibliotecas de terceiros mantêm as próprias licenças. Autores em [CREDITOS.md](CREDITOS.md).

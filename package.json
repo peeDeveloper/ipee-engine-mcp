@@ -1,11 +1,11 @@
 {
   "name": "ipee-engine-mcp",
-  "version": "2.0.1",
+  "version": "3.0.0",
   "description": "Servidor MCP do iPee Engine 2: crie jogos 2D/3D conversando com qualquer assistente compatível com MCP",
   "license": "MIT",
   "type": "module",
   "bin": { "ipee-engine-mcp": "servidor.mjs" },
   "files": ["servidor.mjs", "recursos", "CREDITOS.md"],
   "scripts": { "start": "node servidor.mjs --http" },
-  "engines": { "node": ">=20" }
+  "engines": { "node": ">=22" }
 }
