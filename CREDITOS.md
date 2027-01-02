@@ -150,6 +150,7 @@ Adaptados para o engine: malha, texturas, escala e ossos.
 | Rapier | Apache-2.0 |
 | Preact | MIT |
 | CodeMirror | MIT |
+| meshoptimizer | MIT |
 | fflate | MIT |
 | qrcode-generator | MIT |
 | go-webview2, go-winloader e purego (jogos de computador) | MIT / ISC / Apache-2.0 |
